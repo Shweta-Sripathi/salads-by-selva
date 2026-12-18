@@ -1,16 +1,26 @@
+import { useLocation } from 'react-router-dom';
+
 /**
  * Personal creator signature mark — "S + Swan" pure minimalist outline SVG by Shweta.
- * Clean outline with zero shadow/container, and subtle "by Shweta" label floating below on hover.
+ * Clean outline with zero shadow/container, sitting quietly behind UI layers (z-10).
+ * Automatically shifts to bottom-right on Chef/Admin sidebar portals so it never overlaps the sidebar.
  */
 export default function CreatorMark() {
+  const { pathname } = useLocation();
+  const hasLeftSidebar = pathname.startsWith('/app/chef') || pathname.startsWith('/app/admin');
+
+  const positionClass = hasLeftSidebar
+    ? 'bottom-20 lg:bottom-4 right-4 lg:right-5'
+    : 'bottom-20 lg:bottom-4 left-3.5 lg:left-4';
+
   return (
     <div
-      className="no-print fixed bottom-20 lg:bottom-4 left-3.5 lg:left-4 z-30 group select-none"
+      className={`no-print fixed ${positionClass} z-10 group select-none pointer-events-none`}
       aria-label="by Shweta"
     >
-      <div className="flex flex-col items-center">
+      <div className="flex flex-col items-center pointer-events-auto">
         <div
-          className="text-[var(--color-primary)] opacity-90 group-hover:opacity-100 transition-all duration-300 group-hover:scale-105"
+          className="text-[var(--color-primary)] opacity-85 group-hover:opacity-100 transition-all duration-300 group-hover:scale-105"
           title="by Shweta"
         >
           <svg

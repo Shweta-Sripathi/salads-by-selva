@@ -77,7 +77,7 @@ export default function DashboardLayout({ role }: { role: 'CHEF' | 'ADMIN' }) {
   return (
     <div className="min-h-screen bg-[var(--color-bg)] text-[var(--color-text)] flex pb-20 lg:pb-0">
       {/* Desktop Sidebar */}
-      <aside className="no-print hidden lg:flex w-68 shrink-0 flex-col bg-[var(--color-surface)] border-r border-[var(--color-border)] p-5 sticky top-0 h-screen">
+      <aside className="no-print hidden lg:flex relative z-20 w-68 shrink-0 flex-col bg-[var(--color-surface)] border-r border-[var(--color-border)] p-5 sticky top-0 h-screen">
         <Link to="/" className="flex items-center gap-3 pb-5 border-b border-[var(--color-border)]">
           <img
             src="/logo.jpg"
