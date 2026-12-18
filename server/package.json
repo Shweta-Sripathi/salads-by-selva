@@ -1,0 +1,28 @@
+{
+  "name": "salads-by-selva-server",
+  "version": "2.0.0",
+  "description": "Salads by Selva — Cloud Kitchen API (Supabase Postgres + Auth + Storage)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["salads-by-selva", "cloud-kitchen", "supabase", "express"],
+  "author": "Selva Priya",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "2.49.4",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "zod": "^3.24.2"
+  }
+}

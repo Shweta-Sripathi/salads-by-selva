@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===== SALADS BY SELVA — DESIGN TOKENS (LIGHT + WARM DARK MODE) ===== */
+:root {
+  --color-bg: #F8F1E4;
+  --color-bg-deep: #EFE5D2;
+  --color-surface: #FFFFFF;
+  --color-primary: #2C4A3B;
+  --color-primary-hover: #20372B;
+  --color-primary-contrast: #F8F1E4;
+  --color-accent: #C07C92;
+  --color-accent-soft: #F5E6EB;
+  --color-accent-ink: #8F4A62; /* WCAG AA >= 5.5:1 on warm cream */
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1EB858;
+  --color-text: #2A2A2A;
+  --color-muted: #5E6D63;
+  --color-border: rgba(44, 74, 59, 0.12);
+  --shadow-soft: 0 18px 45px -18px rgba(44, 74, 59, 0.16);
+  --shadow-card: 0 10px 30px -15px rgba(44, 74, 59, 0.10);
+}
+
+html.dark {
+  --color-bg: #15221B;
+  --color-bg-deep: #1C2E24;
+  --color-surface: #20352A;
+  --color-primary: #DDEAE0;
+  --color-primary-hover: #F2F7F3;
+  --color-primary-contrast: #15221B;
+  --color-accent: #D79BB0;
+  --color-accent-soft: rgba(192, 124, 146, 0.18);
+  --color-accent-ink: #EAB8C9;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #2CE06F;
+  --color-text: #F5EFE3;
+  --color-muted: #A9B9AE;
+  --color-border: rgba(248, 241, 228, 0.12);
+  --shadow-soft: 0 20px 50px -18px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 10px 30px -15px rgba(0, 0, 0, 0.35);
+}
+
+@theme {
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-cream: #F8F1E4;
+  --color-cream-deep: #EFE5D2;
+  --color-forest: #2C4A3B;
+  --color-forest-deep: #20372B;
+  --color-rose-brand: #C07C92;
+  --color-whatsapp: #25D366;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-serif);
+}
+
+/* Custom organic blob frame matching salad-by-selva.vercel.app */
+.organic-blob {
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+}
+
+/* Warm scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(44, 74, 59, 0.28);
+  border-radius: 999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(248, 241, 228, 0.22);
+}
+
+/* Shimmer skeletons */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-bg-deep) 25%, var(--color-surface) 50%, var(--color-bg-deep) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 14px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

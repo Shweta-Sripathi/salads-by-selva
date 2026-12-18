@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://salad-by-selva.vercel.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/menu</loc><priority>0.9</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/about</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/rajma-salad</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/sweet-corn-cucumber</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/paneer-protein-bowl</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/fruit-bowl</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/abc-juice</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/products/ash-gourd-juice</loc><priority>0.8</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/privacy-policy</loc><priority>0.4</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/terms</loc><priority>0.4</priority></url>
+  <url><loc>https://salad-by-selva.vercel.app/refund-policy</loc><priority>0.4</priority></url>
+</urlset>
