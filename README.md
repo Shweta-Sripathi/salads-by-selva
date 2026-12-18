@@ -2,9 +2,13 @@
 
 > **"Eat Well • Live Better"** — A full-stack, multi-role cloud kitchen & meal-subscription web platform built for **Salads *by* Selva**, a home-based healthy food brand by Selva Priya.
 
-![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2C4A3B?style=flat-square)
+![Live Demo](https://img.shields.io/badge/Live%20App-salads--by--selva--web.vercel.app-2C4A3B?style=flat-square)
+![API](https://img.shields.io/badge/API-Render%20Cloud-2C4A3B?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-React%2019%20%7C%20TypeScript%20%7C%20Express%20%7C%20Supabase-C07C92?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-10%20Unit%20%2B%2072%20E2E%20Passing-2C4A3B?style=flat-square)
+
+**Live App:** https://salads-by-selva-web.vercel.app  
+**API Health:** https://salads-by-selva-api.onrender.com/api/health
 
 ---
 
